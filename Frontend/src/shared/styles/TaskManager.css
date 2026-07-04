@@ -1,0 +1,371 @@
+/* Modern Task Manager Styles */
+
+/* Table Styling */
+.modern-dark-table .ant-table {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+.modern-dark-table .ant-table-thead > tr > th {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border-bottom: 1px solid rgba(75, 85, 99, 0.3) !important;
+  color: #d1d5db !important;
+  font-weight: 600 !important;
+  padding: 16px !important;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.modern-dark-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(75, 85, 99, 0.2) !important;
+  padding: 16px !important;
+  background: transparent !important;
+  transition: all 0.2s ease !important;
+}
+
+.modern-dark-table .ant-table-tbody > tr:hover > td {
+  background: rgba(55, 65, 81, 0.3) !important;
+}
+
+.modern-dark-table .ant-table-tbody > tr {
+  cursor: default !important;
+}
+
+.modern-dark-table .ant-pagination {
+  color: #9ca3af !important;
+}
+
+.modern-dark-table .ant-pagination-item {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 8px !important;
+}
+
+.modern-dark-table .ant-pagination-item a {
+  color: #d1d5db !important;
+}
+
+.modern-dark-table .ant-pagination-item-active {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+  border-color: #10b981 !important;
+}
+
+.modern-dark-table .ant-pagination-item-active a {
+  color: #fff !important;
+}
+
+.modern-dark-table .ant-pagination-prev button,
+.modern-dark-table .ant-pagination-next button {
+  color: #d1d5db !important;
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 8px !important;
+}
+
+.modern-dark-table .ant-pagination-prev:hover button,
+.modern-dark-table .ant-pagination-next:hover button {
+  color: #10b981 !important;
+  border-color: #10b981 !important;
+}
+
+.modern-dark-table .ant-select-selector {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+/* Modal Styling */
+.modern-task-modal .ant-modal-content {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.95) 0%, rgba(0, 0, 0, 0.95) 100%) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.modern-task-modal .ant-modal-close {
+  color: #9ca3af !important;
+  top: 20px !important;
+  right: 20px !important;
+}
+
+.modern-task-modal .ant-modal-close:hover {
+  color: #fff !important;
+}
+
+.modern-task-modal .ant-form-item-label > label {
+  color: #d1d5db !important;
+  font-weight: 600 !important;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.modern-task-modal .ant-input,
+.modern-task-modal .ant-input-textarea textarea {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.5) !important;
+  color: #fff !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+.modern-task-modal .ant-input:hover,
+.modern-task-modal .ant-input-textarea textarea:hover {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+}
+
+.modern-task-modal .ant-input:focus,
+.modern-task-modal .ant-input-textarea textarea:focus {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.modern-task-modal .ant-input::placeholder,
+.modern-task-modal .ant-input-textarea textarea::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Select Dropdown */
+.modern-task-modal .ant-select-selector {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.5) !important;
+  border-radius: 12px !important;
+  padding: 8px 12px !important;
+  height: auto !important;
+  min-height: 48px !important;
+  transition: all 0.2s ease !important;
+}
+
+.modern-task-modal .ant-select-selector:hover {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+}
+
+.modern-task-modal .ant-select-focused .ant-select-selector {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.modern-task-modal .ant-select-selection-search-input {
+  color: #fff !important;
+}
+
+.modern-task-modal .ant-select-selection-placeholder {
+  color: #6b7280 !important;
+}
+
+.modern-task-modal .ant-select-selection-item {
+  color: #fff !important;
+}
+
+.modern-task-modal .ant-select-arrow {
+  color: #9ca3af !important;
+}
+
+.modern-dropdown.ant-select-dropdown {
+  background: rgba(17, 24, 39, 0.98) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 12px !important;
+  padding: 8px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.modern-dropdown .ant-select-item {
+  color: #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 10px 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.modern-dropdown .ant-select-item-option-selected {
+  background: rgba(16, 185, 129, 0.2) !important;
+  color: #10b981 !important;
+  font-weight: 600 !important;
+}
+
+.modern-dropdown .ant-select-item-option-active {
+  background: rgba(55, 65, 81, 0.5) !important;
+}
+
+/* DatePicker */
+.modern-task-modal .ant-picker {
+  background: rgba(31, 41, 55, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.5) !important;
+  border-radius: 12px !important;
+  padding: 12px 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+.modern-task-modal .ant-picker:hover {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+}
+
+.modern-task-modal .ant-picker-focused {
+  border-color: rgba(75, 85, 99, 0.5) !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.modern-task-modal .ant-picker-input > input {
+  color: #fff !important;
+}
+
+.modern-task-modal .ant-picker-input > input::placeholder {
+  color: #6b7280 !important;
+}
+
+.modern-task-modal .ant-picker-suffix {
+  color: #9ca3af !important;
+}
+
+/* DatePicker Dropdown */
+.ant-picker-dropdown {
+  background: rgba(17, 24, 39, 0.98) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.ant-picker-panel-container {
+  background: transparent !important;
+}
+
+.ant-picker-panel {
+  background: transparent !important;
+  border: none !important;
+}
+
+.ant-picker-header {
+  color: #fff !important;
+  border-bottom: 1px solid rgba(75, 85, 99, 0.3) !important;
+}
+
+.ant-picker-header button {
+  color: #d1d5db !important;
+}
+
+.ant-picker-header button:hover {
+  color: #10b981 !important;
+}
+
+.ant-picker-content th {
+  color: #9ca3af !important;
+}
+
+.ant-picker-cell {
+  color: #d1d5db !important;
+}
+
+.ant-picker-cell:hover:not(.ant-picker-cell-selected):not(.ant-picker-cell-disabled) .ant-picker-cell-inner {
+  background: rgba(55, 65, 81, 0.5) !important;
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+}
+
+.ant-picker-cell-today .ant-picker-cell-inner::before {
+  border-color: transparent !important;
+}
+
+.ant-picker-today-btn {
+  color: #10b981 !important;
+}
+
+/* Popconfirm */
+.ant-popover-inner {
+  background: rgba(17, 24, 39, 0.98) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.ant-popover-message-title {
+  color: #d1d5db !important;
+}
+
+.ant-popover-buttons .ant-btn-primary {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+}
+
+.ant-popover-buttons .ant-btn-default {
+  background: rgba(55, 65, 81, 0.5) !important;
+  border: 1px solid rgba(75, 85, 99, 0.5) !important;
+  color: #d1d5db !important;
+  border-radius: 8px !important;
+}
+
+.ant-popover-buttons .ant-btn-default:hover {
+  background: rgba(75, 85, 99, 0.5) !important;
+  border-color: rgba(107, 114, 128, 0.5) !important;
+  color: #fff !important;
+}
+
+/* Spinner */
+.ant-spin-dot-item {
+  background-color: #10b981 !important;
+}
+
+/* Form Validation */
+.modern-task-modal .ant-form-item-explain-error {
+  color: #f87171 !important;
+  font-size: 12px !important;
+  margin-top: 4px !important;
+}
+
+.modern-task-modal .ant-form-item-has-error .ant-input,
+.modern-task-modal .ant-form-item-has-error .ant-input-textarea textarea,
+.modern-task-modal .ant-form-item-has-error .ant-select-selector,
+.modern-task-modal .ant-form-item-has-error .ant-picker {
+  border-color: #ef4444 !important;
+}
+
+.modern-task-modal .ant-form-item-has-error .ant-input:focus,
+.modern-task-modal .ant-form-item-has-error .ant-input-textarea textarea:focus,
+.modern-task-modal .ant-form-item-has-error .ant-select-focused .ant-select-selector,
+.modern-task-modal .ant-form-item-has-error .ant-picker-focused {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Scrollbar */
+.modern-dark-table ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.modern-dark-table ::-webkit-scrollbar-track {
+  background: rgba(31, 41, 55, 0.5);
+  border-radius: 4px;
+}
+
+.modern-dark-table ::-webkit-scrollbar-thumb {
+  background: rgba(75, 85, 99, 0.5);
+  border-radius: 4px;
+}
+
+.modern-dark-table ::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 114, 128, 0.7);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}

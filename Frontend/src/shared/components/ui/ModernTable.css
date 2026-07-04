@@ -1,0 +1,149 @@
+/* Modern Table Styles */
+.modern-table {
+  background: transparent !important;
+}
+
+.modern-table .ant-table {
+  background: transparent !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.modern-table .ant-table-thead > tr > th {
+  background: linear-gradient(to bottom, rgba(31, 41, 55, 0.8), rgba(17, 24, 39, 0.9)) !important;
+  border-bottom: 1px solid rgba(75, 85, 99, 0.3) !important;
+  color: rgb(209, 213, 219) !important;
+  font-weight: 600 !important;
+  font-family: 'Poppins', sans-serif !important;
+  padding: 16px !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+.modern-table .ant-table-thead > tr > th::before {
+  display: none !important;
+}
+
+.modern-table .ant-table-tbody > tr {
+  background: rgba(31, 41, 55, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.modern-table .ant-table-tbody > tr:hover {
+  background: rgba(31, 41, 55, 0.6) !important;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.1);
+}
+
+.modern-table .ant-table-tbody > tr.even {
+  background: rgba(31, 41, 55, 0.2) !important;
+}
+
+.modern-table .ant-table-tbody > tr.odd {
+  background: rgba(31, 41, 55, 0.4) !important;
+}
+
+.modern-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid rgba(75, 85, 99, 0.2) !important;
+  color: rgb(229, 231, 235) !important;
+  padding: 20px 16px !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 14px !important;
+}
+
+.modern-table .ant-table-tbody > tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.modern-table .ant-empty-description {
+  color: rgb(156, 163, 175) !important;
+}
+
+.modern-table .ant-pagination {
+  margin-top: 24px !important;
+}
+
+.modern-table .ant-pagination-item {
+  background: rgba(31, 41, 55, 0.6) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.modern-table .ant-pagination-item a {
+  color: rgb(209, 213, 219) !important;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.modern-table .ant-pagination-item:hover {
+  background: rgba(16, 185, 129, 0.2) !important;
+  border-color: rgba(16, 185, 129, 0.5) !important;
+}
+
+.modern-table .ant-pagination-item-active {
+  background: linear-gradient(to right, rgb(16, 185, 129), rgb(5, 150, 105)) !important;
+  border-color: rgb(16, 185, 129) !important;
+}
+
+.modern-table .ant-pagination-item-active a {
+  color: white !important;
+}
+
+.modern-table .ant-pagination-prev button,
+.modern-table .ant-pagination-next button {
+  background: rgba(31, 41, 55, 0.6) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 8px !important;
+  color: rgb(209, 213, 219) !important;
+  transition: all 0.3s ease !important;
+}
+
+.modern-table .ant-pagination-prev:hover button,
+.modern-table .ant-pagination-next:hover button {
+  background: rgba(16, 185, 129, 0.2) !important;
+  border-color: rgba(16, 185, 129, 0.5) !important;
+  color: rgb(16, 185, 129) !important;
+}
+
+.modern-table .ant-pagination-disabled button {
+  background: rgba(31, 41, 55, 0.3) !important;
+  border-color: rgba(75, 85, 99, 0.2) !important;
+  color: rgb(107, 114, 128) !important;
+}
+
+.modern-table .ant-select-selector {
+  background: rgba(31, 41, 55, 0.6) !important;
+  border: 1px solid rgba(75, 85, 99, 0.3) !important;
+  border-radius: 8px !important;
+  color: rgb(209, 213, 219) !important;
+}
+
+.modern-table .ant-select-arrow {
+  color: rgb(209, 213, 219) !important;
+}
+
+/* Loading Spinner */
+.modern-table .ant-spin-dot-item {
+  background-color: rgb(16, 185, 129) !important;
+}
+
+/* Scrollbar */
+.modern-table .ant-table-body::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.modern-table .ant-table-body::-webkit-scrollbar-track {
+  background: rgba(31, 41, 55, 0.3);
+  border-radius: 4px;
+}
+
+.modern-table .ant-table-body::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.5);
+  border-radius: 4px;
+}
+
+.modern-table .ant-table-body::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.7);
+}

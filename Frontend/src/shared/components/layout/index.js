@@ -1,0 +1,1 @@
+export { MinimalSidebar } from './MinimalSidebar';
